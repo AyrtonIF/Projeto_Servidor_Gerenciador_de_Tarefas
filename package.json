@@ -1,0 +1,16 @@
+{
+  "name": "projeto_servidor_gerenciador_de_tarefas",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Joao Ayrton",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "uuid": "^13.0.0"
+  }
+}
